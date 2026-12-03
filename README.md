@@ -1,0 +1,1 @@
+# bambu-m1006-sound-generator
