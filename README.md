@@ -29,6 +29,13 @@ A single-file, zero-dependency web application that converts classic video game 
 - **50-Line Buffer Counter & Auto-Chunking:** Tracks active `M1006` note lines and automatically inserts `M1006 W` and `M400` flush breaks every 50 lines so Bambu controllers never truncate longer melodies.
 - **One-Click Copy & Export:** Copy formatted G-code directly to the clipboard or download as a `.gcode` file.
 
+
+Links
+
+• Live Web App: https://rjt4455.github.io/bambu-m1006-sound-generator/
+• MakerWorld Guitar Pick Sound Test Token: https://makerworld.com/en/models/3891713-bambu-m1006-sound-melody-g-code-generator-pick#profileId-4512307 
+• Source Repository: https://github.com/rjt4455/bambu-m1006-sound-generator
+
 ---
 
 ## How to Install Custom End-of-Print Sounds in Bambu Studio
