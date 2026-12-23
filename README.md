@@ -32,9 +32,11 @@ A single-file, zero-dependency web application that converts classic video game 
 
 Links
 
-• Live Web App: https://rjt4455.github.io/bambu-m1006-sound-generator/
+• Live Web App: https://rjt4455.github.io/bambu-m1006-sound-generator/ 
+
 • MakerWorld Guitar Pick Sound Test Token: https://makerworld.com/en/models/3891713-bambu-m1006-sound-melody-g-code-generator-pick#profileId-4512307 
-• Source Repository: https://github.com/rjt4455/bambu-m1006-sound-generator
+
+• Source Repository: https://github.com/rjt4455/bambu-m1006-sound-generator 
 
 ---
 
